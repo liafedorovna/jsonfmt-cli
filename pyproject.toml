@@ -1,0 +1,11 @@
+[project]
+name = "jsonfmt-cli"
+version = "0.1.0"
+description = "Pretty-print JSON files and sort object keys in place with a backup"
+readme = "README.md"
+requires-python = ">=3.9"
+authors = [{ name = "Evan Walsh" }]
+license = { text = "MIT" }
+
+[project.scripts]
+jsonfmt = "jsonfmt.cli:main"
